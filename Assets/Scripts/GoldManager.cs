@@ -10,6 +10,8 @@ public class GoldManager : MonoBehaviour
     public TextMeshProUGUI powerTextButton;
     public TextMeshProUGUI actualPowerText;
 
+    public TimeManager timeManager;
+
     private int powerPrice;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
@@ -19,11 +21,22 @@ public class GoldManager : MonoBehaviour
         powerPrice = 10;
     }
 
+    public void ResetGold()
+    {
+        goldAmount = 0;
+        goldText.text = "0";
+    }
+
     public void ChangeGold()
     {
         goldAmount += power;
     }
    
+    public void AddGold(int goldAAjouter)
+    {
+        goldAmount += goldAAjouter;
+    }
+
 
     public void ChangePower()
     {

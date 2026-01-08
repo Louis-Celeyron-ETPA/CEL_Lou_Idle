@@ -7,11 +7,15 @@ public class TimeManager : MonoBehaviour
     public GoldManager goldeneye;
     public int x;
     public bool shouldXtournerenboucletellaroue;
+
+    Rigidbody2D rigidbody2;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
         StartCoroutine(FaireDesTrucs());
+        goldeneye.ResetGold();
     }
+
 
     public float tempsEcoule;
     // Update is called once per frame
